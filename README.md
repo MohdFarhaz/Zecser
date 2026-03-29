@@ -1,18 +1,31 @@
-# AI Recruitment System - Project Setup
+# AI Recruitment System
 
-## Project Structure
-This repository follows a modular architecture for AI-driven recruitment:
+## 📌 Overview
 
-- `data/`: Storage for resumes and job descriptions.
-- `parsers/`: Logic for PDF/Docx text extraction.
-- `ats_engine/`: Core Applicant Tracking System logic.
-- `screening_ai/`: AI models for candidate filtering.
-- `interview_ai/`: AI agents for candidate interaction.
-- `scoring/`: Evaluation and ranking algorithms.
-- `utils/`: Logging and shared helper functions.
-- `tests/`: Automated validation scripts.
+This project is an AI-based recruitment system that analyzes resumes, filters candidates, and assists in hiring decisions using modular components.
 
-## Setup Instructions
-1. Initialize virtual environment: `python -m venv venv`
-2. Activate: `.\venv\Scripts\activate`
-3. Install dependencies: `pip install -r requirements.txt`
+## 📁 Project Structure
+
+* data/: Storage for resumes and job descriptions
+* parsers/: Logic for PDF/Docx text extraction
+* ats_engine/: Core Applicant Tracking System logic
+* screening_ai/: AI models for candidate filtering
+* interview_ai/: AI agents for candidate interaction
+* scoring/: Evaluation and ranking algorithms
+* utils/: Logging and helper functions
+* tests/: Automated validation scripts
+
+## ⚙️ Setup Instructions
+
+Initialize virtual environment:
+python -m venv venv
+
+Activate:
+.\venv\Scripts\activate
+
+Install dependencies:
+pip install -r requirements.txt
+
+## ▶️ Run Project
+
+python main.py
