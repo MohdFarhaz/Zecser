@@ -1,0 +1,20 @@
+AI Data Entity Design Document
+
+This project defines structured data for AI-based recruitment.
+
+Entities:
+
+1. Candidate Profile:
+   Stores candidate details like name, skills, education, and experience.
+
+2. Job Profile:
+   Contains job requirements such as skills, experience, and role.
+
+3. Skill Object:
+   Represents individual skills of candidates.
+
+4. Experience Object:
+   Represents work history of candidates.
+
+Purpose:
+To convert unstructured resumes and job descriptions into structured data for AI processing.

@@ -1,0 +1,20 @@
+{
+"name": "Rahul Sharma",
+"email": "[rahul@gmail.com](mailto:rahul@gmail.com)",
+"phone": "9876543210",
+"skills": ["Python", "Machine Learning", "SQL", "Communication"],
+"experience": [
+{
+"company": "Tech Solutions",
+"role": "Data Analyst",
+"years": 2
+}
+],
+"education": [
+{
+"degree": "B.Tech",
+"field": "Computer Science"
+}
+],
+"certifications": ["Google Data Analytics"]
+}
